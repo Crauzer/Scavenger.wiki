@@ -1,6 +1,6 @@
 # Property Types 
 
-Every property in a Bin tree has its so called "value type". This type is what enforces the type of the value in which it is stored.
+Every property in a Bin tree has its so called "property type". This type is what enforces the type of the value in which it is stored.
 
 * [None](#None)
 * [Bool](#Bool)
